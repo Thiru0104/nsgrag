@@ -1,0 +1,13 @@
+# NSG RAG Knowledge Base - Requirements
+# Compatible with Python 3.10+
+
+streamlit
+pandas
+numpy
+faiss-cpu
+sentence-transformers
+networkx
+pyvis
+python-dotenv
+openai
+torch
